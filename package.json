@@ -1,0 +1,29 @@
+{
+  "name": "pylearn_group21_partc",
+  "version": "1.0.0",
+  "description": "PyLearn Group 21 Part C server-side course project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check db.js && node --check courseData.js && node --check js/app.js && node --check js/login.js && node --check js/path.js && node --check js/exercise.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elattiass/PyLearn.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/elattiass/PyLearn/issues"
+  },
+  "homepage": "https://github.com/elattiass/PyLearn#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.3.0",
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "mysql2": "^3.22.5"
+  }
+}

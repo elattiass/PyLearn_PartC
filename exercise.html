@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PyLearn | Exercise</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+    <script src="js/exercise.js" defer></script>
+</head>
+<body class="page-exercise">
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">P</span>
+                <span class="brand-text">PyLearn</span>
+            </a>
+
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="login.html">Login</a></li>
+                    <li><a class="nav-link" href="path.html">Learning Path</a></li>
+                    <li><a class="nav-link active" href="exercise.html">Exercise</a></li>
+                    <li><a class="nav-link logout-link" href="login.html" data-logout>Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container exercise-layout">
+            <section class="exercise-main">
+                <div class="exercise-header fade-up">
+                    <p class="eyebrow">Multiple-choice Python practice</p>
+                    <h1 class="section-title">Python Practice Arena</h1>
+                    <p class="stage-line">Current stage: <strong id="stageName">Python Basics</strong></p>
+                    <p id="questionIntro">
+                        Answer short Python questions, get instant feedback, and grow your XP.
+                    </p>
+                </div>
+
+                <article class="quiz-card card">
+                    <div class="quiz-top">
+                        <span id="questionCounter" class="question-counter">Question 1 of 5</span>
+                        <span id="questionTopic" class="topic-pill">Python Basics</span>
+                        <span id="difficultyBadge" class="difficulty-badge easy">Easy</span>
+                        <span id="xpRewardBadge" class="xp-reward-badge">+5 XP</span>
+                    </div>
+
+                    <div id="questionText" class="question-prompt">Loading question...</div>
+
+                    <form id="quizForm" class="quiz-form">
+                        <fieldset id="optionsContainer" class="options-group">
+                            <legend class="sr-only">Answer options</legend>
+                        </fieldset>
+
+                        <p id="practiceNote" class="practice-note">
+                            Select an answer and submit when you are ready.
+                        </p>
+
+                        <div class="quiz-actions">
+                            <button id="submitAnswerBtn" class="btn btn-primary" type="submit">Submit Answer</button>
+                            <button id="previousQuestionBtn" class="btn btn-secondary" type="button">Previous Question</button>
+                            <button id="nextQuestionBtn" class="btn btn-secondary" type="button">Next Question</button>
+                            <button id="restartStageBtn" class="btn btn-warning" type="button">Restart Stage</button>
+                            <a class="text-link" href="path.html">Back to Learning Path</a>
+                        </div>
+                    </form>
+                </article>
+
+                <article id="feedbackBox" class="feedback-box info show" aria-live="polite">
+                    <h3 id="feedbackTitle">Ready when you are</h3>
+                    <p id="feedbackText">
+                        Select one option and submit your answer to see immediate feedback and explanations.
+                    </p>
+                </article>
+            </section>
+
+            <aside class="exercise-sidebar">
+                <article class="card stat-panel">
+                    <h2>Your live progress</h2>
+                    <div class="sidebar-stat">
+                        <span>XP</span>
+                        <strong id="xpSidebar">0</strong>
+                    </div>
+                    <div class="sidebar-stat">
+                        <span>Level</span>
+                        <strong id="levelSidebar">1</strong>
+                    </div>
+                    <div class="sidebar-stat">
+                        <span>Daily streak</span>
+                        <strong id="streakSidebar">0</strong>
+                    </div>
+                    <div class="sidebar-stat">
+                        <span>Stage progress</span>
+                        <strong id="completionSidebar">0/5</strong>
+                    </div>
+                </article>
+
+                <article class="card tracker-panel">
+                    <h2>Question tracker</h2>
+                    <div id="questionTracker" class="question-tracker" aria-label="Question navigation"></div>
+                    <div class="tracker-legend">
+                        <span><span class="legend-dot unanswered-dot"></span>Unanswered</span>
+                        <span><span class="legend-dot correct-dot"></span>Correct</span>
+                        <span><span class="legend-dot incorrect-dot"></span>Incorrect</span>
+                    </div>
+                </article>
+
+                <article class="card tip-panel">
+                    <h2>Learning tip</h2>
+                    <p>
+                        Focus on understanding why the correct answer works. That habit builds stronger
+                        programming confidence than memorizing alone.
+                    </p>
+                </article>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>PyLearn | Group 21</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="login.html">Login</a>
+                <a href="path.html">Learning Path</a>
+                <a href="exercise.html">Exercise</a>
+                <a href="login.html" data-logout>Logout</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
