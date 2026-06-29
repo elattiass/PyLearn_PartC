@@ -98,23 +98,6 @@ Useful checks:
 
    npm run check
 
-Suggested manual tests:
-- Register a new account.
-- Log out and log in again.
-- Open /path or /exercise without being logged in and confirm the server redirects to login.
-- Answer one question correctly and confirm XP increases once.
-- Try answering the same question again and confirm XP does not increase.
-- Restart a stage and confirm old visible answers stay cleared while XP is still protected.
-- Try changing localStorage XP and confirm the server/database does not accept it.
-
-Suggested SQL checks:
-
-   SELECT COUNT(*) FROM questions;
-   SELECT stage_id, COUNT(*) FROM questions GROUP BY stage_id;
-   SELECT * FROM user_answers WHERE user_id = 1;
-   SELECT xp, level, streak FROM users WHERE id = 1;
-   SELECT progress_json FROM user_progress WHERE user_id = 1;
-
 Project structure:
 
 PyLearn_Group21_PartC/
